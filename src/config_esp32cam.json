@@ -1,0 +1,19 @@
+{
+  "esp32_ip": "192.168.4.1",
+  "esp32_port": 81,
+  "stream_path": "/stream",
+  "stream_url": "http://192.168.4.1:81/stream",
+  "fallback_urls": [
+    "http://192.168.4.1:81/stream",
+    "http://192.168.4.1/stream",
+    "http://192.168.4.1/"
+  ],
+  "model_weights": "02_Codigo_y_Pipeline/modelos/yolov8n.pt",
+  "k_desacoplamiento": 5,
+  "conf_threshold": 0.35,
+  "iou_threshold": 0.45,
+  "delta_conf_resync": 0.18,
+  "video_recording_fps": 20.0,
+  "grabaciones_dir": "04_Videos_y_Resultados/grabaciones_esp32cam",
+  "resultados_dir": "04_Videos_y_Resultados/resultados_esp32cam_articulo"
+}
